@@ -1,0 +1,98 @@
+/* Body Styling */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  background: #0f0c29; /* gradient */
+  background-image: url("image.jpeg");
+  position: relative;
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Login Box */
+.box {
+  position: relative;
+  width: 320px;
+  background: linear-gradient(to bottom, #0f0c29, #2c3e50, #fceabb);
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(0, 255, 255, 0.3);
+  transition: 0.5s;
+}
+
+/* Glowing Border Animation */
+.box::before {
+  content: "";
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  right: -2px;
+  bottom: -2px;
+  background: linear-gradient(45deg, #ff0000, #00ffcc, #ff00ff, #00ffcc);
+  z-index: -1;
+  filter: blur(10px);
+  animation: glow 4s linear infinite;
+  border-radius: 15px;
+}
+
+@keyframes glow {
+  0% {
+    filter: hue-rotate(0deg);
+  }
+  100% {
+    filter: hue-rotate(360deg);
+  }
+}
+
+/* Login Form */
+.loginBx h2 {
+  color: white;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.loginBx input[type="text"],
+.loginBx input[type="password"] {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  background: #e7dddd;
+  border: none;
+  border-radius: 5px;
+  color: black;
+}
+/*
+.loginBx input[type="submit"] */
+button {
+  width: 100%;
+  padding: 10px;
+  background: rgb(84, 146, 84);
+  border: none;
+  border-radius: 5px;
+  color: #000;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+/*
+.loginBx input[type="submit"]*/
+button:hover {
+  background: #00aaff;
+}
+
+.group {
+  text-align: center;
+  margin-top: 15px;
+}
+
+.group a {
+  color: blue;
+  margin: 0 10px;
+  font-size: 0.9em;
+  text-decoration: none;
+}

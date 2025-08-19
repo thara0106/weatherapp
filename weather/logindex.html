@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Glowing Login Form</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="box">
+      <div class="login">
+        <div class="loginBx">
+          <h2>Login</h2>
+
+          <input type="text" id="username" placeholder="Username" />
+          <input type="password" id="password" placeholder="Password" />
+          <a href="weatherindex.html"
+            ><button onclick="signIn">sign in</button></a
+          >
+
+          <p id="error" style="color: red"></p>
+          <!--
+          <input type="submit" value="Sign in" />-->
+          <div class="group">
+            <a href="#">Forgot Password</a>
+            <a href="">Sign up</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!--
+    <script>
+      function validateForm() {
+        const username = document.getElementById("username").value;
+        const password = document.getElementById("password").value;
+        const error = document.getElementById("error");
+        //must add underscore.
+        const underscore = username.includes("-");
+        const specialPassword = /\d/.test(password);
+
+        if (!underscore) {
+          error.textContent = "use underscore.";
+          return false;
+        }
+        if (!specialPassword) {
+          error.textContent = "use numerical numbers.";
+          return false;
+        }
+        error.textContent = "";
+        return true;
+      }
+    </script>-->
+  </body>
+</html>
